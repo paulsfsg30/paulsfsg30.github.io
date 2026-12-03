@@ -1,0 +1,4 @@
+Upload the CONTENTS of this ZIP directly to the root of paulsfsg30.github.io.
+Required in root: index.html, styles.css, script.js, 404.html, sitemap.xml, robots.txt, .nojekyll, assets/
+This ZIP intentionally does NOT contain README.md.
+GitHub Pages: Deploy from a branch → main → /(root).
